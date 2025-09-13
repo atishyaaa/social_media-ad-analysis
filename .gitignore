@@ -1,0 +1,19 @@
+# Python-specific ignore
+__pycache__/
+*.pyc
+venv/
+
+# Database files
+*.sqlite
+*.db
+*.sqlite3
+
+# OS-specific temporary files
+.DS_Store
+Thumbs.db
+
+# Plot outputs
+*.png
+*.jpg
+*.jpeg
+*.svg
